@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.content_circle {
+
+    
+    margin-top: 200px;
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    position: relative;
+    left: 0;
+    animation-name: circle;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    margin-left: 50px;
+}
+
+@keyframes circle {
+    10% {
+        margin-left: 500px;
+        width: 200px;
+        height: 200px;
+        background-color: blue;
+    }
+
+    20% {
+        margin-left: 500px;
+        width: 200px;
+        height: 200px;
+        background-color: plum;
+    }
+
+    30% {
+        margin-left: 500px;
+        width: 200px;
+        height: 200px;
+        background-color: plum;
+        margin-right: 2000px;
+    }
+    40% {
+        margin-top: 500px;
+        margin-left: 500px;
+        width: 200px;
+        height: 200px;
+        background-color: red;
+    }
+        50% {
+        margin-left: 500px;
+        width: 200px;
+        height: 200px;
+        background-color: orange;
+    }
+    
+}
